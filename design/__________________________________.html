@@ -1,0 +1,448 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>پنل مدیریت آموزشگاه روانشناسی نوین</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="be6ef24bae050605===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#0F2544',
+        'on-navy': '#FFFFFF',
+        'navy-soft': '#1C3150',
+        'gold': '#C59B43',
+        'on-gold': '#261900',
+        'gold-soft': '#FFEFD6',
+        'pharmacy-green': '#0F6E5B',
+        'success': '#0F6E5B',
+        'on-success': '#FFFFFF',
+        'warning': '#96711C',
+        'on-warning': '#060606',
+        'light-primary': '#005444',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F6E5B',
+        'light-on-primary-container': '#9BEDD5',
+        'light-secondary': '#1C3150',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D6E3FF',
+        'light-on-secondary-container': '#041B3A',
+        'light-tertiary': '#7A5900',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEFD6',
+        'light-on-tertiary-container': '#402D00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FB',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FB',
+        'light-surface-dim': '#D8DADC',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F6',
+        'light-surface-container': '#ECEEF0',
+        'light-surface-container-high': '#E6E8EA',
+        'light-surface-container-highest': '#E0E3E5',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#DAE5E0',
+        'light-on-surface-variant': '#3F4945',
+        'light-outline': '#6F7975',
+        'light-outline-variant': '#BEC9C4',
+        'light-inverse-surface': '#0F2544',
+        'light-inverse-on-surface': '#EFF1F3',
+        'dark-primary': '#84D6BF',
+        'dark-on-primary': '#00382D',
+        'dark-primary-container': '#0F6E5B',
+        'dark-on-primary-container': '#9BEDD5',
+        'dark-secondary': '#B3C7EE',
+        'dark-on-secondary': '#1C3150',
+        'dark-secondary-container': '#334768',
+        'dark-on-secondary-container': '#D6E3FF',
+        'dark-tertiary': '#EEC064',
+        'dark-on-tertiary': '#402D00',
+        'dark-tertiary-container': '#5D4200',
+        'dark-on-tertiary-container': '#FFDEA3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101415',
+        'dark-on-background': '#E0E3E5',
+        'dark-surface': '#101415',
+        'dark-surface-dim': '#101415',
+        'dark-surface-bright': '#363A3B',
+        'dark-surface-container-lowest': '#0B0F10',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2C',
+        'dark-surface-container-highest': '#323537',
+        'dark-on-surface': '#E0E3E5',
+        'dark-surface-variant': '#3F4945',
+        'dark-on-surface-variant': '#BEC9C4',
+        'dark-outline': '#88938E',
+        'dark-outline-variant': '#3F4945',
+        'dark-inverse-surface': '#E0E3E5',
+        'dark-inverse-on-surface': '#191C1E',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '14px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '62px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['34px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap;
+      direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Persistent Admin Sidebar -->
+    <aside class="w-full lg:w-72 bg-navy text-on-navy shrink-0 flex flex-col justify-between p-gutter-lg border-l border-gold/20">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-center gap-gutter-sm pb-gutter-md border-b border-light-outline/30">
+          <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">admin_panel_settings</span>
+          </div>
+          <div>
+            <p data-design-text-token="title-md" class="font-title text-title-md text-on-navy">پنل مدیریت</p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-gold">آموزشگاه روانشناسی نوین</p>
+          </div>
+        </div>
+
+        <nav aria-label="منوی پنل مدیریت" class="flex flex-col gap-2">
+          <button type="button" data-tab="orders" class="tab-btn w-full flex items-center gap-gutter-sm px-4 py-3 rounded bg-light-primary text-light-on-primary text-right transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">سفارش‌ها و پرداخت‌ها</span>
+          </button>
+          <button type="button" data-tab="certificates" class="tab-btn w-full flex items-center gap-gutter-sm px-4 py-3 rounded hover:bg-navy-soft text-light-surface-container-high text-right transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">workspace_premium</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">هنرجویان و صدور مدرک</span>
+          </button>
+          <button type="button" data-tab="settings" class="tab-btn w-full flex items-center gap-gutter-sm px-4 py-3 rounded hover:bg-navy-soft text-light-surface-container-high text-right transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">tune</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">تنظیمات ربات و آموزشگاه</span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="pt-gutter-lg border-t border-light-outline/30 flex flex-col gap-gutter-sm">
+        <a href="../home/NovinPharmacyAcademy.html" class="w-full inline-flex items-center justify-center gap-gutter-sm px-4 py-2.5 rounded border border-gold/40 text-gold-soft hover:bg-navy-soft transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">بازگشت به وب‌سایت</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Dashboard Content -->
+    <main class="flex-1 min-w-0 p-gutter-md lg:p-gutter-xl flex flex-col gap-gutter-xl">
+      <!-- Top Bar -->
+      <header class="flex flex-wrap items-center justify-between gap-gutter-md bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-md">
+        <div>
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-navy">داشبورد مدیریت آموزشگاه روانشناسی نوین</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">مدیریت سفارش‌های ربات تلگرام، وضعیت پرداخت، هنرجویان و صدور مدرک پایان دوره</p>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">lock</span>
+            <span>احراز هویت مدیر (Supabase Auth)</span>
+          </span>
+        </div>
+      </header>
+
+      <!-- Security Notice Banner -->
+      <div class="bg-gold-soft border border-gold/50 rounded-lg p-gutter-md flex items-start gap-gutter-md">
+        <span class="material-symbols-outlined text-light-tertiary text-title-lg shrink-0" aria-hidden="true">shield</span>
+        <div>
+          <p data-design-text-token="title-md" class="font-title text-title-md text-navy">معماری امن بک‌اند و اتصال به ربات تلگرام</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            توکن ربات تلگرام (<span dir="ltr" class="font-mono">@Packigmedicalbot</span>)، کلیدهای سرویس Supabase و تأیید اعتبار تراکنش‌های درگاه پرداخت در سمت سرور (Backend / Edge Functions) نگهداری می‌شوند و هرگز در کد فرانت‌اند قرار نمی‌گیرند. داده‌های نمایش‌داده‌شده در این پیش‌نمایش نمونه هستند.
+          </p>
+        </div>
+      </div>
+
+      <!-- KPI Summary Cards -->
+      <section class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-gutter-md">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-lg flex flex-col gap-1">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">فروش تاییدشده دوره</span>
+          <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tabular-nums">۱۰,۵۰۰,۰۰۰ تومان</p>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-lg flex flex-col gap-1">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">سفارش‌های موفق</span>
+          <p data-design-text-token="headline-md" class="font-headline text-headline-md text-navy tabular-nums">۳ سفارش</p>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-lg flex flex-col gap-1">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">تعداد کل هنرجویان</span>
+          <p data-design-text-token="headline-md" class="font-headline text-headline-md text-navy tabular-nums">۲,۰۴۵ هنرجو</p>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-lg flex flex-col gap-1">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">مدارک آماده صدور</span>
+          <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-tertiary tabular-nums">۲ مدرک</p>
+        </article>
+      </section>
+
+      <!-- TAB 1: Orders & Payments -->
+      <section id="tab-orders" class="tab-panel flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-navy">مدیریت سفارش‌ها و سوابق پرداخت ربات تلگرام</h2>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <input id="order-search" type="search" placeholder="جستجوی نام هنرجو یا شناسه..." class="rounded border-light-outline-variant bg-light-surface-container-lowest text-body-md px-3 py-2">
+            <select id="order-filter" aria-label="فیلتر وضعیت سفارش" class="rounded border-light-outline-variant bg-light-surface-container-lowest text-body-md px-3 py-2">
+              <option value="all">همه سفارش‌ها</option>
+              <option value="success">پرداخت موفق</option>
+              <option value="failed">پرداخت ناموفق</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- COMPONENT: table-standard -->
+        <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg overflow-x-auto">
+          <table class="w-full text-right border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant/60">
+              <tr>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-navy">شناسه سفارش</th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-navy">نام هنرجو</th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-navy">دوره خریداری‌شده</th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-navy">مبلغ</th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-navy">تاریخ ثبت</th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-navy">وضعیت پرداخت</th>
+              </tr>
+            </thead>
+            <tbody id="orders-tbody" class="divide-y divide-light-outline-variant/40">
+              <tr data-status="success" class="hover:bg-light-surface-container-low/60">
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-navy" dir="ltr">TG-10421</td>
+                <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface">سارا محمدی</td>
+                <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface">دوره جامع تکنسین داروخانه</td>
+                <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface tabular-nums">۳,۵۰۰,۰۰۰ تومان</td>
+                <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface-variant tabular-nums">۱۴۰۵/۰۹/۲۸</td>
+                <td class="px-gutter-md py-3"><span class="inline-flex px-2.5 py-1 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm">پرداخت موفق</span></td>
+              </tr>
+              <tr data-status="success" class="hover:bg-light-surface-container-low/60">
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-navy" dir="ltr">TG-10422</td>
+                <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface">امیرحسین رضایی</td>
+                <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface">دوره جامع تکنسین داروخانه</td>
+                <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface tabular-nums">۳,۵۰۰,۰۰۰ تومان</td>
+                <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface-variant tabular-nums">۱۴۰۵/۰۹/۲۹</td>
+                <td class="px-gutter-md py-3"><span class="inline-flex px-2.5 py-1 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm">پرداخت موفق</span></td>
+              </tr>
+              <tr data-status="failed" class="hover:bg-light-surface-container-low/60">
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-navy" dir="ltr">TG-10423</td>
+                <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface">مریم کریمی</td>
+                <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface">دوره جامع تکنسین داروخانه</td>
+                <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface tabular-nums">۳,۵۰۰,۰۰۰ تومان</td>
+                <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface-variant tabular-nums">۱۴۰۵/۰۹/۳۰</td>
+                <td class="px-gutter-md py-3"><span class="inline-flex px-2.5 py-1 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">پرداخت ناموفق</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TAB 2: Students & PDF Certificate Issuance -->
+      <section id="tab-certificates" hidden class="tab-panel grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+        <div class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-navy">صدور مدرک پایان دوره</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">صدور مدرک فقط پس از تأیید تکمیل دوره توسط مدیر انجام می‌شود.</p>
+
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-navy">نام و نام خانوادگی دانشجو</span>
+            <input id="cert-student-name" type="text" value="سارا محمدی" class="rounded border-light-outline-variant bg-light-background text-body-md">
+          </label>
+
+          <label class="flex items-center gap-2 cursor-pointer">
+            <input id="cert-approved" type="checkbox" checked class="rounded text-light-primary focus:ring-light-primary">
+            <span class="font-label text-label-md text-navy">تأیید تکمیل ۷ روز حضوری و ۳۰ ساعت غیرحضوری</span>
+          </label>
+
+          <button id="cert-download-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-3 rounded hover:bg-pharmacy-green transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">picture_as_pdf</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">صدور و دانلود مدرک PDF</span>
+          </button>
+          <p id="cert-status-msg" class="font-label text-label-sm text-light-primary" hidden>قالب مدرک آماده است. تولید فایل PDF نهایی پس از اتصال به سرویس بک‌اند فعال می‌شود.</p>
+        </div>
+
+        <!-- Certificate Preview -->
+        <div class="lg:col-span-7 bg-light-surface-container-lowest border-4 border-gold/60 rounded-xl p-gutter-xl shadow-md flex flex-col justify-between gap-gutter-lg text-center">
+          <div class="flex flex-col items-center gap-2 border-b border-light-outline-variant/50 pb-gutter-md">
+            <span class="material-symbols-outlined text-headline-lg text-light-primary" aria-hidden="true">workspace_premium</span>
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-navy">گواهینامه پایان دوره تخصصی</h3>
+            <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">آموزشگاه روانشناسی نوین</p>
+          </div>
+
+          <div class="flex flex-col gap-3 py-4">
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">بدین‌وسیله گواهی می‌شود سرکار خانم / جناب آقای</p>
+            <p id="cert-preview-name" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-navy">سارا محمدی</p>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">
+              دوره جامع <strong class="text-navy">آموزش تکنسین داروخانه، نسخه‌خوانی و قفسه‌چینی داروخانه</strong> را با موفقیت به پایان رسانده‌اند.
+            </p>
+          </div>
+
+          <div class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant/50">
+            <div class="text-right">
+              <p class="font-label text-label-sm text-light-on-surface-variant">مدرس دوره</p>
+              <p class="font-title text-title-md text-navy">آقای نعمتی</p>
+            </div>
+            <div class="w-28 h-16 rounded border border-dashed border-gold flex items-center justify-center text-center p-2">
+              <span class="font-label text-label-sm text-light-tertiary">جایگاه مهر و امضای مدیر</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: Academy & Bot Settings -->
+      <section id="tab-settings" hidden class="tab-panel bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-xl">
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-navy mb-6">تنظیمات آموزشگاه، لینک ربات و راه‌های ارتباطی</h2>
+        <form class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-navy">نام مجموعه</span>
+            <input type="text" value="آموزشگاه روانشناسی نوین" class="rounded border-light-outline-variant bg-light-background text-body-md">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-navy">قیمت دوره (تومان)</span>
+            <input type="text" value="۳,۵۰۰,۰۰۰" class="rounded border-light-outline-variant bg-light-background text-body-md tabular-nums">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-navy">لینک ربات ثبت‌نام تلگرام</span>
+            <input type="url" dir="ltr" value="https://t.me/Packigmedicalbot" class="rounded border-light-outline-variant bg-light-background font-mono text-mono-md">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-navy">شماره تماس مدیر</span>
+            <input type="tel" dir="ltr" value="+98 939 780 9837" class="rounded border-light-outline-variant bg-light-background font-mono text-mono-md">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-navy">لینک واتساپ مدیر</span>
+            <input type="url" dir="ltr" value="https://wa.me/989397809837" class="rounded border-light-outline-variant bg-light-background font-mono text-mono-md">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-navy">لینک تلگرام مدیر</span>
+            <input type="url" dir="ltr" value="https://t.me/+989397809837" class="rounded border-light-outline-variant bg-light-background font-mono text-mono-md">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-navy">ایمیل آموزشگاه (قابل تنظیم)</span>
+            <input type="email" dir="ltr" placeholder="info@novin-academy.ir" class="rounded border-light-outline-variant bg-light-background font-mono text-mono-md">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-navy">آدرس اینستاگرام (قابل تنظیم)</span>
+            <input type="text" dir="ltr" placeholder="@novin_pharmacy_academy" class="rounded border-light-outline-variant bg-light-background font-mono text-mono-md">
+          </label>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabPanels = document.querySelectorAll('.tab-panel');
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.tab;
+        tabBtns.forEach(b => {
+          b.classList.remove('bg-light-primary', 'text-light-on-primary');
+          b.classList.add('text-light-surface-container-high');
+        });
+        btn.classList.add('bg-light-primary', 'text-light-on-primary');
+        btn.classList.remove('text-light-surface-container-high');
+        tabPanels.forEach(p => {
+          if (p.id === 'tab-' + target) p.removeAttribute('hidden');
+          else p.setAttribute('hidden', '');
+        });
+      });
+    });
+
+    const filterSelect = document.getElementById('order-filter');
+    const searchInput = document.getElementById('order-search');
+    const orderRows = document.querySelectorAll('#orders-tbody tr');
+    function filterOrders() {
+      const statusVal = filterSelect ? filterSelect.value : 'all';
+      const q = searchInput ? searchInput.value.trim() : '';
+      orderRows.forEach(row => {
+        const matchStatus = statusVal === 'all' || row.dataset.status === statusVal;
+        const matchText = !q || row.textContent.includes(q);
+        row.style.display = (matchStatus && matchText) ? '' : 'none';
+      });
+    }
+    if (filterSelect) filterSelect.addEventListener('change', filterOrders);
+    if (searchInput) searchInput.addEventListener('input', filterOrders);
+
+    const certInput = document.getElementById('cert-student-name');
+    const certPreview = document.getElementById('cert-preview-name');
+    if (certInput && certPreview) {
+      certInput.addEventListener('input', () => {
+        certPreview.textContent = certInput.value || 'نام دانشجو';
+      });
+    }
+    const certBtn = document.getElementById('cert-download-btn');
+    const certMsg = document.getElementById('cert-status-msg');
+    if (certBtn && certMsg) {
+      certBtn.addEventListener('click', () => certMsg.removeAttribute('hidden'));
+    }
+  </script>
+
+
+</body></html>
